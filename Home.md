@@ -1,1 +1,1 @@
-# Seja Bem Vindo(a) à Turma Virtual #
+# Seja Bem Vindo(a) a Turma Virtual #
