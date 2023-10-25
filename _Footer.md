@@ -1,0 +1,7 @@
+## O que é um Banco de Dados? ##
+
+Bancos de dados ou bases de dados são conjuntos de arquivos relacionados entre si, podendo conter registros sobre pessoas, lugares ou informações em geral. São coleções organizadas de informações, geralmente armazenada em formato eletrônico, que permite a recuperação, gerenciamento e análise eficientes de dados. Esses dados podem ser de natureza variada, como textos, números, imagens, vídeos, sistemas de gerenciamento de informações pessoais até grandes sistemas de processamento de transações em empresas. 
+
+Os dados são geralmente organizados em tabelas, que consistem em linhas (registros) e colunas (campos). Cada linha representa uma entrada de dados individual e cada coluna contém um tipo específico de informação. 
+
+Cada Banco é projetado para atender a necessidades específicas. Alguns exemplos incluem o bancos de dados relacionais (RDBMS) que armazena os dados em tabelas relacionadas (MySQL, Oracle e PostgreSQL), o banco de dados (NoSQL) projetado para lidar com tipos de dados não estruturados ou semiestruturados (MongoDB e Cassandra), tempos também os bancos de dados em memória que armazena os dados na memória principal, permitindo um acesso mais rápido (Redis e Memcached), os bancos de dados de gráficos que são projetados para armazenar e consultar dados de forma eficiente em estruturas de grafo (Neo4j), e o banco de dados de séries temporais especializados em armazenar e consultar dados de séries temporais, como registros de sensores e métricas de desempenho (InfluxDB). 
