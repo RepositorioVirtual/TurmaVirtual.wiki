@@ -119,3 +119,18 @@ Muitas vezes as pessoas que se formam nessa modalidade de educação são vítim
 É importante lembrar que a maioria das pessoas que frequentam a Educação de Jovens e Adultos entendem a importância da educação, portanto estão lá por que desejam e/ou precisam. Geralmente, as pessoas que se formam nessa modalidade de educação, assim como as formadas pelo ensino regular, podem apresentar desempenho satisfatório no mercado de trabalho, assim como na continuidade dos estudos, inclusive no Ensino Superior.
 
 
+## Educação Profissional e Tecnológico (EPT)
+
+
+A Educação Profissional e Tecnológica (EPT) é uma modalidade de ensino no Brasil que tem como objetivo preparar os indivíduos para o mundo do trabalho, proporcionando uma formação técnica e tecnológica mais específica e voltada para as demandas do mercado. Ela integra-se à Educação Básica, formando uma educação articulada e em contínua atualização.
+
+A EPT busca oferecer uma formação profissional alinhada às necessidades do setor produtivo e do mundo do trabalho, preparando os estudantes para atuar em diferentes áreas profissionais, adquirindo competências e habilidades específicas.
+
+Algumas características importantes da Educação Profissional e Tecnológica são fornecer cursos que capacitam os estudantes em áreas específicas, proporcionando conhecimentos teóricos e práticos necessários para a atuação profissional. Além de buscar alinhar sua oferta formativa às demandas do mercado de trabalho, promovendo parcerias com empresas e setores produtivos para garantir a atualização das grades curriculares.
+
+Pode-se também oferecer diferentes níveis de formação, desde cursos de curta duração até graduações tecnológicas, de acordo com as necessidades e aspirações dos estudantes. Procura articular-se com a educação básica, possibilitando uma formação mais completa e coerente para os estudantes, integrando saberes e habilidades. E está em constante atualização, adaptando-se às mudanças tecnológicas, às novas demandas do mercado e às inovações educacionais.
+
+A EPT no Brasil é oferecida por instituições de ensino técnico, escolas técnicas, institutos federais, centros federais de educação tecnológica, escolas estaduais e privadas, além de outros estabelecimentos de ensino autorizados pelos órgãos competentes. Ela desempenha um papel crucial na formação de profissionais qualificados e no desenvolvimento socioeconômico do país.
+
+
+
