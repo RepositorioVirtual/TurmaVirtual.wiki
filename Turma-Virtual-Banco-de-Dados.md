@@ -86,3 +86,73 @@ A seleção (σ) (letra grega sigma), é uma operação para um conjunto inicial
 A Projeção é indicada pela letra grega (pi (π)), que produz um conjunto onde há um elemento para cada elemento do conjunto de entrada, sendo que a estrutura dos membros do conjunto resultante é definida nos argumentos da operação, podendo ser entendida como uma operação que filtra as colunas de uma tabela. Por operar sobre apenas um conjunto de entrada é classificada como uma operação unária.
 
 ! [] ()
+
+A união produz como resultado uma relação que contém todas as linhas da primeira relação seguidas de todas as linhas da segunda tabela. A Relação resultante possui a mesma quantidade de colunas que as relações originais, e tem um número de linhas que é no máximo igual à soma das linhas das relações fornecidas como operandos, já que as linhas que são comuns a ambas as relações aparecem uma única vez no resultado.
+
+União (∪): Combina duas relações com o mesmo esquema, mantendo apenas tuplas distintas.
+
+! [] ()
+
+A interseção é uma operação adicional que produz como resultado uma tabela que contém, sem repetições, todos os elementos que são comuns às duas tabelas fornecidas como operandos. As tabelas devem ser união-compatíveis.
+
+Interseção (∩): Retorna tuplas que estão presentes em ambas as relações
+
+! [] ()
+
+A diferença é uma operação que requer como operandos duas relações união-compatíveis, ou seja, estruturalmente idênticas. O resultado é uma relação que possui todas as linhas que existem na primeira relação e não existem na segunda.
+Diferença (−): Retorna tuplas presentes em uma relação, mas não na outra.
+
+! [] ()
+
+O resultado do produto cartesiano de duas relações é uma terceira relação contendo todas as combinações possíveis entre os elementos das relações originais.
+
+Essa relação resultante possuirá um número de colunas que é igual à soma das quantidades de colunas das duas relações iniciais, e um número de linhas igual ao produto do número de suas linhas. 
+
+Portanto, se fizermos o produto cartesiano de uma relação (A) que possua 5 colunas e 10 linhas com uma relação (B) onde existem 3 colunas e 8 linhas, a relação resultante terá 5+3= 8 colunas e 10*8= 80 linhas.
+
+Produto Cartesiano (×): Combina todas as tuplas de uma relação com todas as tuplas de outra relação.
+
+! [] ()
+
+O resultado da operação junção natural é uma relação com todas as combinações das tuplas na relação1 (R1) e relação2 (R2) nas quais os seus atributos em comum são iguais.
+
+É uma operação que produz uma combinação entre as linhas de uma relação com as linhas correspondentes de outra relação, sendo em princípio correspondente a uma seleção pelos atributos de relacionamento sobre um produto cartesiano dessas relações:
+
+A operação de junção foi criada porque esse tipo de combinação de tabelas é muito comum, facilitando com isso a escrita de expressões. A tabela resultante de uma junção tem todas as colunas da primeira tabela e todas da segunda tabela.
+
+Junção (⨝): Combina tuplas de duas relações com base em uma condição específica.
+
+! [] ()
+
+Essas operações podem ser combinadas para formar consultas complexas e expressar uma variedade de operações de manipulação e consulta de dados em bancos de dados relacionais. A álgebra relacional serve como a base para a linguagem SQL, que é amplamente usada para consultar e manipular bancos de dados relacionais.
+
+A normalização de banco de dados é um processo essencial no design de sistemas de gerenciamento de banco de dados (SGBD) para garantir a eficiência, a integridade e a consistência dos dados armazenados. Ela envolve a organização de dados em tabelas e a aplicação de regras específicas para minimizar a redundância e evitar anomalias de atualização, exclusão e inserção.
+
+### Os principais objetivos da normalização são:
+
+Eliminar a redundância de dados: Evitar a repetição desnecessária de informações, o que economiza espaço e reduz a possibilidade de inconsistências;
+
+Evitar anomalias de atualização, exclusão e inserção: Garantir que as operações de atualização, exclusão e inserção de dados não causem problemas inesperados, como a perda de informações;
+
+Manter a consistência dos dados: Certificar-se de que os dados estão consistentes em todo o banco de dados, o que é fundamental para a precisão das informações;
+
+A normalização é geralmente dividida em várias formas normais (1NF, 2NF, 3NF, BCNF, 4NF, 5NF etc.), cada uma com regras específicas para garantir a organização adequada dos dados;
+
+Primeira Forma Normal (1NF):
+Cada coluna em uma tabela deve conter apenas valores atômicos (indivisíveis).
+Todas as entradas em uma coluna devem ser do mesmo tipo.
+
+Segunda Forma Normal (2NF):
+Atende aos requisitos da 1NF.
+Todos os atributos não chave estão totalmente dependentes da chave primária.
+
+Terceira Forma Normal (3NF):
+Atende aos requisitos da 2NF.
+
+A eliminação de qualquer coluna não chave não deve causar a perda de informações sobre outras colunas não chave;
+
+A normalização pode ser estendida para formas normais superiores (por exemplo, a BCNF) dependendo da complexidade e das necessidades do banco de dados;
+
+É importante equilibrar a normalização para evitar a complexidade excessiva e garantir um desempenho adequado do banco de dados, pois a normalização excessiva pode levar a muitas junções (joins), o que pode impactar a performance em consultas. Portanto, o projeto do banco de dados deve levar em consideração os requisitos específicos do sistema em termos de desempenho, escalabilidade e flexibilidade.
+
+
