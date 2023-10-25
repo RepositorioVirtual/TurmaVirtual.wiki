@@ -16,7 +16,7 @@ A álgebra booleana é um sistema matemático composto por operadores, regras, p
 - AND simbolizado por (.): representa a conjunção de duas proposições (produto lógico). 
 Se duas proposições são verdadeiras, então a conjunção também é verdadeira.
 
-
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/EletroDigi_And.PNG)
 
 - OR simbolizado por (+): representa a disjunção de duas proposições (soma lógica). 
 Se pelo menos uma das proposições é verdadeira, então a disjunção também é verdadeira.
@@ -29,3 +29,5 @@ Os dois (AND, OR) correspondem, respectivamente, às operações de interseção
 Também existe uma negação (NOT), que nega o valor de uma proposição ou complemento.
 - NOT : Se o sinal de entrada for 0 ela produz uma saída 1, se a entrada for 1 ela produz uma saída 0.
 
+- ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/EletroDigi_Not.PNG)
+- ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/Eletro_Not_2.PNG)
