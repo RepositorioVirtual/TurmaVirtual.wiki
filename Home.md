@@ -1,1 +1,1 @@
-# Turma Virtual do Campus Ipanguaçu
+# Seja Bem Vindo(a) à Turma Virtual do Campus Ipanguaçu #
