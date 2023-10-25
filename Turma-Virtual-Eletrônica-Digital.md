@@ -10,7 +10,7 @@ George Boole morreu de pneumonia em 8 de dezembro de 1864, aos 49 anos de idade.
 
 > O que é Álgebra Booleana? 
 
-A álgebra booleana é um sistema matemático composto por operadores, regras, postulados e teoremas para representar as proposições, suas funções e variáveis. Assim como na álgebra convencional, os valores podem assumir apenas um dentre os que podem ser traduzidos como {Falso (0) e Verdadeiro (1)}, no raciocínio humano, {Desligado e Ligado} em circuitos de chaveamento, {0 e 1} no sistema binário, e {0v, +5v} na eletrônica digital. 
+A álgebra booleana é um sistema matemático composto por operadores, regras, postulados e teoremas que representam as proposições, suas funções e variáveis. Assim como na álgebra convencional, os valores pode-se se assumir apenas um valor dentre os possíveis traduzidos como {Falso e Verdadeiro} no raciocínio humano, {Ligado e Desligado} em circuitos de chaveamento, {0 e 1} no sistema binário, e {0v, +5v} na eletrônica digital. 
 
 
 - AND simbolizado por (.): representa a conjunção de duas proposições (produto lógico). 
