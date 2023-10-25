@@ -67,20 +67,34 @@ Circuitos aritméticos na eletrônica digital referem-se a circuitos eletrônico
 
 Aqui alguns dos principais circuitos aritméticos utilizados na eletrônica digital:
 
--
--
--
--
--
--
-Somador Binário: Um somador binário é um circuito que realiza a adição de números binários. Existem diferentes tipos de somadores, como o somador completo (full adder) e o somador meio-subtrator (half adder).
-Subtrator Binário: Um subtrator binário é um circuito que executa a subtração de números binários. É construído usando somadores binários e pode ser um subtrator completo (full subtractor) ou meio-subtrator (half subtractor).
-Multiplicador Binário: Um multiplicador binário é um circuito que executa a multiplicação de dois números binários. Pode ser implementado usando técnicas como multiplicação parcial, multiplicação de Booth, ou multiplicação sequencial.
-Divisor Binário: Um divisor binário é um circuito que executa a divisão de dois números binários. A divisão binária é um processo mais complexo e geralmente requer múltiplos ciclos de clock para concluir a operação.
-Comparador: Um comparador binário é um circuito que compara dois números binários e determina sua relação (igual, maior ou menor). Pode ser usado para operações de controle ou para tomada de decisões em lógica digital.
-Multiplexador: Embora não seja diretamente um circuito aritmético, um multiplexador é um componente essencial em muitos circuitos aritméticos. Ele é usado para selecionar uma das várias entradas com base em sinais de controle.
-Demultiplexador: Assim como o multiplexador, o demultiplexador é um componente importante em circuitos aritméticos. Ele roteia um sinal de entrada para uma das várias saídas com base em sinais de controle.
-Registradores: Os registradores são elementos de memória usados para armazenar temporariamente dados em um circuito aritmético, essenciais para operações sequenciais.
-Estes circuitos aritméticos são essenciais para o processamento eficiente de dados em sistemas digitais, proporcionando a base para uma ampla gama de aplicações eletrônicas.
+- Somador Binário;
+- Subtrator Binário;
+- Multiplicador Binário; 
+- Divisor Binário;
+- Comparador;
+- Multiplexador;
+- Demultiplexador;
+- Registradores;
+
+Sendo que:
+
+- Um somador binário é um circuito que realiza a adição de números binários. Existem diferentes tipos de somadores, como o somador completo (full adder) e o somador meio-subtrator (half adder).
+
+- Um subtrator binário é um circuito que executa a subtração de números binários. É construído usando somadores binários e pode ser um subtrator completo (full subtractor) ou meio-subtrator (half subtractor).
+
+- Um multiplicador binário é um circuito que executa a multiplicação de dois números binários. Pode ser implementado usando técnicas como multiplicação parcial, multiplicação de Booth, ou multiplicação sequencial.
+
+- Um divisor binário é um circuito que executa a divisão de dois números binários. A divisão binária é um processo mais complexo e geralmente requer múltiplos ciclos de clock para concluir a operação.
+
+- Um comparador binário é um circuito que compara dois números binários e determina sua relação (igual, maior ou menor). Pode ser usado para operações de controle ou para tomada de decisões em lógica digital.
+
+
+- (Embora não seja diretamente um circuito aritmético), um multiplexador é um componente essencial em muitos circuitos aritméticos. Ele é usado para selecionar uma das várias entradas com base em sinais de controle.
+
+- (Assim como o multiplexador), o demultiplexador é um componente importante em circuitos aritméticos. Ele roteia um sinal de entrada para uma das várias saídas com base em sinais de controle.
+
+- Os registradores são elementos de memória usados para armazenar temporariamente dados em um circuito aritmético, essenciais para operações sequenciais.
+
+Todos estes circuitos aritméticos são essenciais para o processamento eficiente de dados em sistemas digitais, proporcionando a base para uma ampla gama de aplicações eletrônicas.
 
  
