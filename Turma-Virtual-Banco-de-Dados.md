@@ -1,4 +1,4 @@
-# Turma Virtual de Banco de Dados 
+
 
 ## O que é um Banco de Dados? ##
 
