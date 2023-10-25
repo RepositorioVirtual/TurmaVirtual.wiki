@@ -21,6 +21,8 @@ Se duas proposições são verdadeiras, então a conjunção também é verdadei
 - OR simbolizado por (+): representa a disjunção de duas proposições (soma lógica). 
 Se pelo menos uma das proposições é verdadeira, então a disjunção também é verdadeira.
 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/6af0db9c3c39a8b8ea8f896140b77f68b7239e7a/img3.PNG)
+
 Os dois (AND, OR) correspondem, respectivamente, às operações de interseção e união da teoria dos conjuntos;
 
 
