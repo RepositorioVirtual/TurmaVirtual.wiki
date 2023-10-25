@@ -1,6 +1,6 @@
 
 
-## O que é um Banco de Dados? ##
+## O que é um Banco de Dados? 
 
 Bancos de dados ou bases de dados são conjuntos de arquivos relacionados entre si, podendo conter registros sobre pessoas, lugares ou informações em geral. São coleções organizadas de informações, geralmente armazenada em formato eletrônico, que permite a recuperação, gerenciamento e análise eficientes de dados. Esses dados podem ser de natureza variada, como textos, números, imagens, vídeos, sistemas de gerenciamento de informações pessoais até grandes sistemas de processamento de transações em empresas. 
 
@@ -50,5 +50,39 @@ logo após isso, outras empresas passaram a implementar soluções através dess
 
 A entidade-relacionamento, também conhecida como (ER), foi criada em 1976 por Peter Chen, sendo logo considerada como padrão para modelagem conceitual. A entidade se designa como um “conjunto de objetos da realidade modelada sobre os quais deseja-se manter informações no banco de dados.”, considerando é claro, somente os objetos sobre os quais se deseja manter as informações. 
 
+! [] ()
+
+! [] ()
+
+Diagramas ER são mais utilizados para projetar ou depurar bancos de dados relacionais nas áreas de engenharia de software, sistemas de informações empresariais, educação e pesquisa, pois eles estão relacionados com diagramas de estrutura de dados (DEDs), que incidem sobre as relações de elementos dentro de entidades em vez de relações entre as próprias entidades. 
+
+! [] ()
+
+Os DERs, usam um conjunto definido de símbolos, tais como retângulos, diamantes, ovais e linhas de conexão para representar a interconectividade de entidades, relacionamentos e seus atributos, já que eles espelham estruturas gramaticais, onde entidades são substantivos e relacionamentos são verbos.
 
 
+### Entidade
+
+Uma entidade é algo que pode ser definido, e ter dados armazenados sobre ele como uma pessoa, um objeto, conceito ou evento. Pense em entidades como substantivos, assim como um cliente, estudante, carro ou produto.
+
+Entidades são categorizadas como forte, fraca ou associativa. Uma entidade forte pode ser definida unicamente pelos seus próprios atributos, enquanto uma entidade fraca não pode. Uma entidade associativa junta entidades (ou elementos) dentro de um conjunto de entidades. 
+
+### Relacionamento
+
+Como entidades atuam umas sobre as outras ou estão associadas uma com a outra. Pense em relacionamentos como verbos. Um estudante por exemplo, pode se inscrever em um curso, as duas entidades aqui seriam o aluno e o curso, e o relacionamento descrito é o ato de matricular-se, assim conectando as duas entidades. Relacionamentos são tipicamente representados por diamantes ou etiquetas diretamente sobre as linhas de ligação. No relacionamento recursivo por exemplo, a mesma entidade participa mais de uma vez na relação.
+
+## Álgebra Relacional
+
+A álgebra relacional é um conjunto de operações matemáticas que é utilizada para manipular e consultar dados armazenados em um banco de dados relacional. Ela fornece uma linguagem formal para descrever operações de consulta e transformações sobre tabelas (relações) em um banco de dados.
+
+Ela opera em relações que são conjuntos de tuplas (linhas) com atributos (colunas), essas operações na álgebra relacional são operações de conjunto, onde os resultados também são relações.
+
+### Aqui Estão Algumas Operações Fundamentais Da Álgebra Relacional:
+
+A seleção (σ) (letra grega sigma), é uma operação para um conjunto inicial fornecido como argumento, que produz um subconjunto estruturalmente idêntico, mas apenas com os elementos do conjunto original que atendem a uma determinada condição (chamada de predicado). A seleção pode ser entendida como uma operação que filtra as linhas de uma relação (tabela), e é uma operação unária, pois opera sobre um único conjunto de dados.
+
+! [] ()
+
+A Projeção é indicada pela letra grega (pi (π)), que produz um conjunto onde há um elemento para cada elemento do conjunto de entrada, sendo que a estrutura dos membros do conjunto resultante é definida nos argumentos da operação, podendo ser entendida como uma operação que filtra as colunas de uma tabela. Por operar sobre apenas um conjunto de entrada é classificada como uma operação unária.
+
+! [] ()
