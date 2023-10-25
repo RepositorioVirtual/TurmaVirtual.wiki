@@ -34,3 +34,19 @@ Também existe uma negação (NOT), que nega o valor de uma proposição ou comp
 
 
 ## Teorema de Morgan
+
+O teorema de Morgan é um princípio fundamental na teoria de conjuntos e álgebra booleana que estabelece duas regras importantes que descrevem a relação entre as operações de união e interseção, assim como a relação entre a negação de conjuntos. O teorema leva o nome do matemático britânico Augustus De Morgan, que foi formulado no século XIX. Existem duas formas do teorema de Morgan, uma relacionada à união e à negação, e outra relacionada à interseção e à negação.
+
+Teorema de Morgan para a união e a negação: O teorema estabelece que a negação da união dos conjuntos é igual à interseção de suas negações: 
+
+[ \neg (A \cup B) = \neg A \cap \neg B ]
+
+Teorema de Morgan para a interseção e a negação: O teorema estabelece que a negação da interseção de dois conjuntos é igual à união de suas negações: 
+
+[ \neg (A \cap B) = \neg A \cup \neg B ]
+
+Esses regulamentos são fundamentais em matemática e têm aplicações em lógica, álgebra booleana, teoria de conjuntos e diversas áreas onde se manipulam conjuntos e operações relacionadas a eles. Ajuda a simplificar expressões e realizar manipulações algébricas no contexto de conjuntos e lógica.
+
+
+
+ 
