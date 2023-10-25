@@ -16,7 +16,7 @@ A álgebra booleana é um sistema matemático composto por operadores, regras, p
 - AND simbolizado por (.): representa a conjunção de duas proposições (produto lógico). 
 Se duas proposições são verdadeiras, então a conjunção também é verdadeira.
 
-! [] (img2.PNG)
+
 
 - OR simbolizado por (+): representa a disjunção de duas proposições (soma lógica). 
 Se pelo menos uma das proposições é verdadeira, então a disjunção também é verdadeira.
