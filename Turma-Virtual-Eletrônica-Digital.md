@@ -98,3 +98,30 @@ Sendo que:
 Todos estes circuitos aritméticos são essenciais para o processamento eficiente de dados em sistemas digitais, proporcionando a base para uma ampla gama de aplicações eletrônicas.
 
  
+## Flip-Flop 
+
+Um flip-flop é um circuito digital sequencial que é capaz de armazenar um bit de informação. Ele é composto por duas saídas, Q e Q̅, que representam os dois estados possíveis do flip-flop: 1 e 0. O flip-flop também possui uma ou mais entradas, que são usadas para controlar o seu estado.
+
+Existem vários tipos de flip-flops, mas os mais comuns são:
+
+- Flip-flop (RS): possui duas entradas, R (reset) e S (set). Quando a entrada R é ativada, o flip-flop é resetado para o estado 0. Quando a entrada S é ativada, o flip-flop é setado para o estado 1.
+
+- Flip-flop (JK): possui duas entradas, J e K. Quando a entrada J é ativada, o flip-flop comuta para o estado 1. Quando a entrada K é ativada, o flip-flop comuta para o estado 0. Se ambas as entradas J e K forem ativadas simultaneamente, o flip-flop comuta para o seu estado complementar.
+
+- Flip-flop (D): possui uma entrada, D. O flip-flop armazena o valor da entrada D na borda de subida do sinal de clock.
+
+- Flip-flop (T): possui uma entrada, T. O flip-flop comuta para o seu estado complementar na borda de subida do sinal de clock.
+
+
+> Onde são aplicados na eletrônica digital ?
+
+- Memória: flip-flops podem ser usados para armazenar dados na memória, como em chips de memória RAM e ROM.
+
+- Contadores: flip-flops podem ser usados para construir contadores, que são circuitos que contam o número de pulsos recebidos em uma entrada.
+
+- Registradores: flip-flops podem ser usados para construir registradores, que são circuitos que armazenam um conjunto de bits de dados.
+
+- Máquinas de estado: flip-flops podem ser usados para construir máquinas de estado, que são circuitos que controlam o comportamento de um sistema com base no seu estado atual e nas suas entradas.
+
+
+
