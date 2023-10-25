@@ -37,6 +37,8 @@ Também existe uma negação (NOT), que nega o valor de uma proposição ou comp
 
 O teorema de Morgan é um princípio fundamental na teoria de conjuntos e álgebra booleana que estabelece duas regras importantes que descrevem a relação entre as operações de união e interseção, assim como a relação entre a negação de conjuntos. O teorema leva o nome do matemático britânico Augustus De Morgan, que foi formulado no século XIX. Existem duas formas do teorema de Morgan, uma relacionada à união e à negação, e outra relacionada à interseção e à negação.
 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/Ele_Morg_1.PNG)
+
 Teorema de Morgan para a união e a negação: O teorema estabelece que a negação da união dos conjuntos é igual à interseção de suas negações: 
 
 [ \neg (A \cup B) = \neg A \cap \neg B ]
@@ -48,5 +50,37 @@ Teorema de Morgan para a interseção e a negação: O teorema estabelece que a 
 Esses regulamentos são fundamentais em matemática e têm aplicações em lógica, álgebra booleana, teoria de conjuntos e diversas áreas onde se manipulam conjuntos e operações relacionadas a eles. Ajuda a simplificar expressões e realizar manipulações algébricas no contexto de conjuntos e lógica.
 
 
+## Mapas de Karnaugh
+
+
+O mapa de Karnaugh é mais uma técnica criada para simplificar uma expressão lógica ou até mesmo converter uma tabela verdade em um circuito lógico, tudo isso de forma simples e metódica. São ferramentas gráficas usadas no design e simplificação de circuitos lógicos no âmbito da teoria do design de circuitos digitais. Esses mapas ajudam a simplificar expressões algébricas de funções booleanas, o que facilita a implementação e otimização de circuitos.
+
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/Ele_kar_1.PNG)
+
+Karnaugh prove um método sistemático para simplificação de expressões Booleanas que, se usado adequadamente, produz uma expressão de soma-de-produtos ou produto-de-somas mínima. Um mapa de Karnaugh também é similar a uma Tabela-Verdade porque todos os valores possíveis das variáveis de entrada e a saída resultante para cada valor estão presentes no mapa. Um arranjo de “células” no qual cada célula representa um valor binário das variáveis de entrada e o mesmo pode ser utilizado para expressões com duas, três, quatro e cinco variáveis. Para um número maior de células, existe um outro método chamado de “Quine- McClusky”.
+
+O número de células numa mapa de Karnaugh e igual ao número de total de combinações possíveis das variáveis de entrada que e igual ao número de linhas da Tabela-Verdade. Uma expressão booleana tem que estar primeiro na forma padrão antes de usarmos o mapa de Karnaugh. Se uma expressão não estiver na forma padrão, então ela deve ser convertida para a forma padrao usando o procedimento abordado anteriormente ou através de expansão numérica.
+
+## Circuitos Aritméticos
+
+Circuitos aritméticos na eletrônica digital referem-se a circuitos eletrônicos projetados para executar operações aritméticas, como adição, subtração, multiplicação e divisão, em números binários. Estes circuitos são fundamentais em muitas aplicações, incluindo processadores de computadores, calculadoras, sistemas de controle e muito mais. 
+
+Aqui alguns dos principais circuitos aritméticos utilizados na eletrônica digital:
+
+-
+-
+-
+-
+-
+-
+Somador Binário: Um somador binário é um circuito que realiza a adição de números binários. Existem diferentes tipos de somadores, como o somador completo (full adder) e o somador meio-subtrator (half adder).
+Subtrator Binário: Um subtrator binário é um circuito que executa a subtração de números binários. É construído usando somadores binários e pode ser um subtrator completo (full subtractor) ou meio-subtrator (half subtractor).
+Multiplicador Binário: Um multiplicador binário é um circuito que executa a multiplicação de dois números binários. Pode ser implementado usando técnicas como multiplicação parcial, multiplicação de Booth, ou multiplicação sequencial.
+Divisor Binário: Um divisor binário é um circuito que executa a divisão de dois números binários. A divisão binária é um processo mais complexo e geralmente requer múltiplos ciclos de clock para concluir a operação.
+Comparador: Um comparador binário é um circuito que compara dois números binários e determina sua relação (igual, maior ou menor). Pode ser usado para operações de controle ou para tomada de decisões em lógica digital.
+Multiplexador: Embora não seja diretamente um circuito aritmético, um multiplexador é um componente essencial em muitos circuitos aritméticos. Ele é usado para selecionar uma das várias entradas com base em sinais de controle.
+Demultiplexador: Assim como o multiplexador, o demultiplexador é um componente importante em circuitos aritméticos. Ele roteia um sinal de entrada para uma das várias saídas com base em sinais de controle.
+Registradores: Os registradores são elementos de memória usados para armazenar temporariamente dados em um circuito aritmético, essenciais para operações sequenciais.
+Estes circuitos aritméticos são essenciais para o processamento eficiente de dados em sistemas digitais, proporcionando a base para uma ampla gama de aplicações eletrônicas.
 
  
