@@ -31,3 +31,6 @@ Também existe uma negação (NOT), que nega o valor de uma proposição ou comp
 
 - ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/EletroDigi_Not.PNG)
 - ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/Eletro_Not_2.PNG)
+
+
+## Teorema de Morgan
