@@ -1,1 +1,27 @@
-# Eletrônica Digital 
+## Álgebra de Boole e suas Expressões Booleanas
+
+> MAS QUEM É BOOLE ?
+
+George Boole foi um matemático e filósofo britânico, nascido em Lincoln na Inglaterra, em 2 de novembro de 1815. Ele é considerado um dos fundadores da computação moderna, por ter desenvolvido a álgebra booleana, um sistema matemático que representa a lógica proposicional.
+
+Conhecido por ser autodidata, começou a estudar matemática aos 12 anos de idade e publicou seu primeiro artigo matemático aos 16 anos, e aos 20 anos já havia publicado um livro sobre equações diferenciais (OH LOCO). Existe uma crença generalizada de que Boole era principalmente um lógico, mas ele se tornou um matemático reconhecido muito antes de ter escrito uma única palavra sobre lógica. Em 1838, ele escreveria seu primeiro artigo matemático, mas somente em  1854, ele publicou seu livro mais importante, "Uma investigação das leis do pensamento", no qual ele desenvolveu a álgebra booleana usando apenas dois valores, verdadeiro e falso, para representar a lógica proposicional, sendo considerada inclusive, uma contribuição fundamental para o desenvolvimento da computação moderna, sendo usada em todos os computadores para representar e processar informações lógicas.
+
+George Boole morreu de pneumonia em 8 de dezembro de 1864, aos 49 anos de idade. ✞
+
+> O que é Álgebra Booleana? 
+
+A álgebra booleana é um sistema matemático composto por operadores, regras, postulados e teoremas para representar as proposições, suas funções e variáveis. Assim como na álgebra convencional, os valores podem assumir apenas um dentre os que podem ser traduzidos como {Falso (0) e Verdadeiro (1)}, no raciocínio humano, {Desligado e Ligado} em circuitos de chaveamento, {0 e 1} no sistema binário, e {0v, +5v} na eletrônica digital. 
+
+
+- AND simbolizado por (.): representa a conjunção de duas proposições (produto lógico). 
+Se duas proposições são verdadeiras, então a conjunção também é verdadeira.
+
+- OR simbolizado por (+): representa a disjunção de duas proposições (soma lógica). 
+Se pelo menos uma das proposições é verdadeira, então a disjunção também é verdadeira.
+
+Os dois (AND, OR) correspondem, respectivamente, às operações de interseção e união da teoria dos conjuntos;
+
+
+Também existe uma negação (NOT), que nega o valor de uma proposição ou complemento.
+- NOT : Se o sinal de entrada for 0 ela produz uma saída 1, se a entrada for 1 ela produz uma saída 0.
+
