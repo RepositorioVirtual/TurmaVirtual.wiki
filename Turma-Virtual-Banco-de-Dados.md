@@ -1,6 +1,6 @@
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/Banco_de_dados.jpg?raw=true)
 
-
-## O que é um Banco de Dados? 
+> O que é um Banco de Dados? 
 
 Bancos de dados ou bases de dados são conjuntos de arquivos relacionados entre si, podendo conter registros sobre pessoas, lugares ou informações em geral. São coleções organizadas de informações, geralmente armazenada em formato eletrônico, que permite a recuperação, gerenciamento e análise eficientes de dados. Esses dados podem ser de natureza variada, como textos, números, imagens, vídeos, sistemas de gerenciamento de informações pessoais até grandes sistemas de processamento de transações em empresas. 
 
