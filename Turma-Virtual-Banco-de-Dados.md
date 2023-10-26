@@ -20,11 +20,11 @@ A redundância controlada de dados acontece quando o software tem conhecimento d
 
 Já a redundância (não controlada) de dados acontece quando a responsabilidade pela manutenção da sincronia entre as diversas representações de uma informação está com o usuário e não com o software. Esse tipo de redundância inclusive deve ser evitado, pois traz consigo vários tipos de problemas como a mesma informação entrando várias vezes no sistema do computador exigindo um processamento e trabalho desnecessário, ou então, inconsistências de dados por erros do próprio usuário modificando a informação. 
 
-! [] ()
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img1.png?raw=true)
 
 Para Solucionar os problemas causados pelas redundâncias nas informações, foi criado o compartilhamento de dados, dessa forma cada informação é armazenada uma única vez, sendo acessada pelos vários sistemas que dela necessitam, e isso é claro tem um reflexo na estrutura do software e nas estruturas internas dos arquivos que passa a ser mais complexos, pois eles devem ser construídos de forma a atender às necessidades de diferentes partes dos sistemas. Para contornar este problema, usa-se um sistema de gerência de banco de dados (SGBD).
 
-! [] ()
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img2.png?raw=true)
 
 A programação de aplicações em computadores sofreu profundas modificações desde seus primórdios, as operações da interface dos usuários, as transformações de dados e cálculos, as operações de armazenamento de dados, bem como as tarefas de comunicação com outros sistemas e programas. No início, usava-se linguagens como COBOL, Basic, C e outras, e os programadores incorporavam em um único programa toda funcionalidade desejada, hoje, a grande maioria dos programas comunica-se com os usuários através de interfaces gráficas de janelas.
 
@@ -50,15 +50,18 @@ logo após isso, outras empresas passaram a implementar soluções através dess
 
 A entidade-relacionamento, também conhecida como (ER), foi criada em 1976 por Peter Chen, sendo logo considerada como padrão para modelagem conceitual. A entidade se designa como um “conjunto de objetos da realidade modelada sobre os quais deseja-se manter informações no banco de dados.”, considerando é claro, somente os objetos sobre os quais se deseja manter as informações. 
 
-! [] ()
+- ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img3.png?raw=true)
 
-! [] ()
+- ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img4.png?raw=true)
 
 Diagramas ER são mais utilizados para projetar ou depurar bancos de dados relacionais nas áreas de engenharia de software, sistemas de informações empresariais, educação e pesquisa, pois eles estão relacionados com diagramas de estrutura de dados (DEDs), que incidem sobre as relações de elementos dentro de entidades em vez de relações entre as próprias entidades. 
 
-! [] ()
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img5.png?raw=true)
 
 Os DERs, usam um conjunto definido de símbolos, tais como retângulos, diamantes, ovais e linhas de conexão para representar a interconectividade de entidades, relacionamentos e seus atributos, já que eles espelham estruturas gramaticais, onde entidades são substantivos e relacionamentos são verbos.
+
+
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img6.png?raw=true)
 
 
 ### Entidade
@@ -70,6 +73,23 @@ Entidades são categorizadas como forte, fraca ou associativa. Uma entidade fort
 ### Relacionamento
 
 Como entidades atuam umas sobre as outras ou estão associadas uma com a outra. Pense em relacionamentos como verbos. Um estudante por exemplo, pode se inscrever em um curso, as duas entidades aqui seriam o aluno e o curso, e o relacionamento descrito é o ato de matricular-se, assim conectando as duas entidades. Relacionamentos são tipicamente representados por diamantes ou etiquetas diretamente sobre as linhas de ligação. No relacionamento recursivo por exemplo, a mesma entidade participa mais de uma vez na relação.
+
+> Símbolos e Notações De Diagramas (ER)
+
+
+ESTILO NOTAÇÃO CHEN:
+- ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img7.png?raw=true)
+
+- ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img8.png?raw=true)
+
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img9.png?raw=true)
+
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img10.png?raw=true)
+
+
+![]( https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img11.png?raw=true)
+
+
 
 ## Álgebra Relacional
 
