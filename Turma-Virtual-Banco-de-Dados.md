@@ -101,28 +101,28 @@ Ela opera em relações que são conjuntos de tuplas (linhas) com atributos (col
 
 A seleção (σ) (letra grega sigma), é uma operação para um conjunto inicial fornecido como argumento, que produz um subconjunto estruturalmente idêntico, mas apenas com os elementos do conjunto original que atendem a uma determinada condição (chamada de predicado). A seleção pode ser entendida como uma operação que filtra as linhas de uma relação (tabela), e é uma operação unária, pois opera sobre um único conjunto de dados.
 
-! [] ()
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img12.png?raw=true)
 
 A Projeção é indicada pela letra grega (pi (π)), que produz um conjunto onde há um elemento para cada elemento do conjunto de entrada, sendo que a estrutura dos membros do conjunto resultante é definida nos argumentos da operação, podendo ser entendida como uma operação que filtra as colunas de uma tabela. Por operar sobre apenas um conjunto de entrada é classificada como uma operação unária.
 
-! [] ()
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img13.png?raw=true)
 
 A união produz como resultado uma relação que contém todas as linhas da primeira relação seguidas de todas as linhas da segunda tabela. A Relação resultante possui a mesma quantidade de colunas que as relações originais, e tem um número de linhas que é no máximo igual à soma das linhas das relações fornecidas como operandos, já que as linhas que são comuns a ambas as relações aparecem uma única vez no resultado.
 
 União (∪): Combina duas relações com o mesmo esquema, mantendo apenas tuplas distintas.
 
-! [] ()
+https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img14.png?raw=true
 
 A interseção é uma operação adicional que produz como resultado uma tabela que contém, sem repetições, todos os elementos que são comuns às duas tabelas fornecidas como operandos. As tabelas devem ser união-compatíveis.
 
 Interseção (∩): Retorna tuplas que estão presentes em ambas as relações
 
-! [] ()
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img15.png?raw=true)
 
 A diferença é uma operação que requer como operandos duas relações união-compatíveis, ou seja, estruturalmente idênticas. O resultado é uma relação que possui todas as linhas que existem na primeira relação e não existem na segunda.
 Diferença (−): Retorna tuplas presentes em uma relação, mas não na outra.
 
-! [] ()
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img16.png?raw=true)
 
 O resultado do produto cartesiano de duas relações é uma terceira relação contendo todas as combinações possíveis entre os elementos das relações originais.
 
@@ -132,7 +132,7 @@ Portanto, se fizermos o produto cartesiano de uma relação (A) que possua 5 col
 
 Produto Cartesiano (×): Combina todas as tuplas de uma relação com todas as tuplas de outra relação.
 
-! [] ()
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img17.png?raw=true)
 
 O resultado da operação junção natural é uma relação com todas as combinações das tuplas na relação1 (R1) e relação2 (R2) nas quais os seus atributos em comum são iguais.
 
@@ -142,7 +142,7 @@ A operação de junção foi criada porque esse tipo de combinação de tabelas 
 
 Junção (⨝): Combina tuplas de duas relações com base em uma condição específica.
 
-! [] ()
+![]( https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img18.png?raw=true)
 
 Essas operações podem ser combinadas para formar consultas complexas e expressar uma variedade de operações de manipulação e consulta de dados em bancos de dados relacionais. A álgebra relacional serve como a base para a linguagem SQL, que é amplamente usada para consultar e manipular bancos de dados relacionais.
 
