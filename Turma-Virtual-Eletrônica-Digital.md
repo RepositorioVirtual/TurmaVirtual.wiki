@@ -2,11 +2,15 @@
 
 > MAS QUEM É BOOLE ?
 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/boole01.jpg?raw=true)
+
 George Boole foi um matemático e filósofo britânico, nascido em Lincoln na Inglaterra, em 2 de novembro de 1815. Ele é considerado um dos fundadores da computação moderna, por ter desenvolvido a álgebra booleana, um sistema matemático que representa a lógica proposicional.
 
 Conhecido por ser autodidata, começou a estudar matemática aos 12 anos de idade e publicou seu primeiro artigo matemático aos 16 anos, e aos 20 anos já havia publicado um livro sobre equações diferenciais (OH LOCO). Existe uma crença generalizada de que Boole era principalmente um lógico, mas ele se tornou um matemático reconhecido muito antes de ter escrito uma única palavra sobre lógica. Em 1838, ele escreveria seu primeiro artigo matemático, mas somente em  1854, ele publicou seu livro mais importante, "Uma investigação das leis do pensamento", no qual ele desenvolveu a álgebra booleana usando apenas dois valores, verdadeiro e falso, para representar a lógica proposicional, sendo considerada inclusive, uma contribuição fundamental para o desenvolvimento da computação moderna, sendo usada em todos os computadores para representar e processar informações lógicas.
 
 George Boole morreu de pneumonia em 8 de dezembro de 1864, aos 49 anos de idade. ✞
+
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/boole02.jpg?raw=true)
 
 > O que é Álgebra Booleana? 
 
