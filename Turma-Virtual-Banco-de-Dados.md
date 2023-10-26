@@ -111,7 +111,7 @@ A união produz como resultado uma relação que contém todas as linhas da prim
 
 União (∪): Combina duas relações com o mesmo esquema, mantendo apenas tuplas distintas.
 
-https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img14.png?raw=true
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ban_img14.png?raw=true)
 
 A interseção é uma operação adicional que produz como resultado uma tabela que contém, sem repetições, todos os elementos que são comuns às duas tabelas fornecidas como operandos. As tabelas devem ser união-compatíveis.
 
