@@ -1,4 +1,5 @@
 ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/Banco_de_dados.jpg?raw=true)
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/bancdados.gif?raw=true)
 
 > O que é um Banco de Dados? 
 
