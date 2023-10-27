@@ -15,3 +15,17 @@ Existem alguns tipos de estruturas de dados, alguns mais específicos outros que
 Também temos as Estruturas de dados lineares que incluem listas, pilhas e filas. Os alunos aprendem como essas estruturas funcionam e como implementá-las, sendo estruturas essenciais para a organização de dados de forma sequencial. Da mesma forma temos os dados NÃO lineares onde estão inclusas em árvores, grafos e tabelas de dispersão (hash tables). As árvores por sua vez incluem estruturas como árvores binárias, árvores balanceadas (AVL e Red-Black), e árvores B. Já grafos são usados para modelar relações complexas entre dados 
 
 Um dos aspectos mais críticos da disciplina de Estrutura de Dados é entender e analisar a eficiência dos algoritmos, pois os alunos aprendem a calcular a complexidade de tempo e espaço de diferentes algoritmos para determinar o desempenho relativo. Além da teoria, os alunos geralmente aplicam esses conceitos em projetos práticos, como implementar um sistema de gerenciamento de contatos, um mecanismo de busca ou um jogo de palavras.
+
+## Estruturas de Pilhas
+
+## Estruturas de Filas
+
+## Estruturas de Listas Encadeadas
+
+## Estruturas de Dados não Lineares (Árvores);
+
+## Árvores Binárias
+
+## Árvores AVL
+
+## Árvores Rubro-Negras;
