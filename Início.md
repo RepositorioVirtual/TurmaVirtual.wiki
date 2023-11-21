@@ -1,1 +1,0 @@
-#Turma Virtual do Campus Ipanguaçu (IFRN-IP) 
