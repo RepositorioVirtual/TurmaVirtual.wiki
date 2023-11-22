@@ -2,7 +2,7 @@
 
 # Um DARDO ou Vários DADOS_?! 
 
-Tirando o nosso trocadilho semântico do português, nessa sala discutiremos os dados da programação. Eles representam uma unidade ou um elemento de informação que pode ser acessado através de um identificador - por exemplo, uma (Variável).
+Tirando o nosso trocadilho semântico do português, nessa sala discutiremos os dados da programação. Eles representam uma unidade e um elemento de informação que pode ser acessado através de um identificador - ou seja, uma (Variável).
 
 - MAS, o que é uma Estrutura de Dados?
 
@@ -10,9 +10,9 @@ Uma Estrutura de Dados é um conceito fundamental na ciência da computação e 
 
 Existem várias estruturas de dados com diferentes propósitos e características, cada uma adequada para tipos específicos de tarefa. A escolha da estrutura de dados adequada depende das necessidades específicas de um algoritmo ou aplicação como o tipo de dados a serem armazenados, a frequência de operações de acesso aos dados e as restrições de desempenho. Um banco de dados (por exemplo), usa estruturas de dados para armazenar e organizar dados de clientes, produtos e transações, já um sistema de arquivos, usa à estrutura de dado para armazenar e organizar arquivos em um disco rígido, assim como, um navegador web usa estruturas de dados para armazenar e organizar páginas da web em um cache, ou um jogo de computador usa estruturas de dados para armazenar e organizar objetos do jogo, como personagens, inimigos e itens.
 
-![]()
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr02.PNG?raw=true)
 
-Um dos aspectos mais críticos da disciplina de Estrutura de Dados é entender e analisar a eficiência dos algoritmos, pois os é necessário aprender a calcular a complexidade de tempo e espaço de diferentes algoritmos para determinar o desempenho relativo, pois geralmente aplicam-se esses conceitos em projetos práticos, como implementação de um sistema de gerenciamento de contatos, um mecanismo de busca ou um jogo de palavras.
+Um dos aspectos mais críticos da disciplina de Estrutura de Dados é entender e analisar a eficiência dos algoritmos, pois os é necessário aprender a calcular a complexidade de tempo e espaço de diferentes algoritmos para determinar o desempenho relativo, pois geralmente são aplicados esses conceitos em projetos práticos, como implementação de um sistema de gerenciamento de contatos, um mecanismo de busca ou um jogo de palavras.
 
 - Os tipos dados básicos introduzem os tipos de dados fundamentais, como inteiros, números de ponto flutuante, caracteres e booleanos, sendo que, esses tipos de dados são armazenados em memória.
 
