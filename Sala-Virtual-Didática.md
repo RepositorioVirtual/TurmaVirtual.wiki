@@ -1,6 +1,11 @@
+![]( https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/dida_03.jpg?raw=true)
 
+- Aqui, falaremos da Didática e de sua evolução histórica, além é claro de toda a sua adaptação ao ensino brasileiro.
 
-## Conceito de Didática
+## Você sabe o que é Didática ? 
+
+Se um professor tem alguns conhecimentos, porém eles não são suficientes para exercer bem a função, de modo que os alunos aprendam, isso pode significar que lhe falta conhecimentos sobre à didática.
+
 
 No dia a dia, usamos a linguagem para inúmeros fins e em inúmeras circunstâncias, porém, nos preocupamos em usá-la com clareza, precisão, expressividade, em ritmo e com determinado tom de voz. A linguagem didática é mais cuidada e mais expressiva do que a linguagem coloquial, mas é menos dramática, enfática e elaborada do que a linguagem retórica (dos discursos).
 
@@ -8,7 +13,6 @@ A linguagem didática deve ser educativa, não deve usar palavras chulas e de ba
 
 Mas, então, a Didática é algo que se tem ou não tem? Sim e não! Sim, porque é composta de conhecimentos adquiridos por diversos meios, inclusive por meio da formação escolar ao longo do percurso como estudante, assim como aprendendo esses conhecimentos em disciplinas do currículo de formação de professores, tal como esta. A conotação de ter baseia-se num modo de ser, de se comportar em sala de aula nos momentos de ensinar. 
 
-Quando se diz que tem didática é porque se reconhece que o professor sabe ensinar bem, de um modo que os alunos aprendem. Mas também podemos dizer que não, e isso, então, significa que o professor tem alguns conhecimentos, porém eles não são suficientes para exercer bem a função, de modo que os alunos aprendam. E a Didática pode então fornecer esses conhecimentos.
 
  
 ## Evolução da Didática
@@ -44,8 +48,10 @@ As ideias de Lev Vygotsky, especialmente sua teoria sociocultural, também foram
 
 ## Educação de Jovens e Adultos
 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/dida_eja_02.png?raw=true)
 
 A Educação de Jovens e Adultos (EJA) é um programa do Governo Federal e Ministério da Educação (MEC) de ensino, destinada a pessoas que não tiveram a oportunidade de concluir seus estudos na idade adequada (18 anos). Ela é voltada para jovens e adultos que desejam retomar os estudos e obter a certificação do ensino fundamental nível II e ensino médio.
+
 Infelizmente o Brasil ainda tem 13,1 milhões de analfabetos, com 15 anos de idade ou mais, que ainda não sabem ler e nem escrever. O Ministério da Educação (MEC) considera a alfabetização uma política pública de educação prioritária e está trabalhando para sanar dívidas referentes aos programas Brasil Alfabetizado, Programa Nacional de Inclusão de Jovens (ProJovem) e Educação de Jovens e Adultos (EJA).
 
 A EJA visa proporcionar uma educação flexível e adaptada às necessidades e realidades dos estudantes adultos, levando em consideração suas experiências de vida e conhecimentos prévios. Muitos dos estudantes da EJA trabalham durante o dia ou têm outras responsabilidades, o que exige uma organização diferenciada dos horários de aula e a oferta de flexibilidade nos métodos de ensino.
