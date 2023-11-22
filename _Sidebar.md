@@ -1,5 +1,0 @@
-* [inicio](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Introdu%C3%A7%C3%A3o)
-* [Sala Virtual Banco de Dados](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Sala-Virtual-de-Estrutura-de-Dados)
-* [Sala Virtual de Didatica](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Sala-Virtual-Did%C3%A1tica)
-* [Sala Virtual de Banco de Dados](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Turma-Virtual-Banco-de-Dados)
-* [Sala Virtual de Eletrônica Digital](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Turma-Virtual-Eletr%C3%B4nica-Digital)
