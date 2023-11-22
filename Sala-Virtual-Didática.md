@@ -1,3 +1,5 @@
+
+
 ## Conceito de Didática
 
 No dia a dia, usamos a linguagem para inúmeros fins e em inúmeras circunstâncias, porém, nos preocupamos em usá-la com clareza, precisão, expressividade, em ritmo e com determinado tom de voz. A linguagem didática é mais cuidada e mais expressiva do que a linguagem coloquial, mas é menos dramática, enfática e elaborada do que a linguagem retórica (dos discursos).
