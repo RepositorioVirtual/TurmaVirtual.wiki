@@ -1,1 +1,1 @@
-Thierry Silva_IFRN_Campus_Ipanguaçu_IP_thierry.silva@escolar.ifrn.edu.br
+Thierry Silva - IFRN - Campus Ipanguaçu_(IP) - thierry.silva@escolar.ifrn.edu.br
