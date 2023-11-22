@@ -1,1 +1,1 @@
-çç
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil03.jpg?raw=true)
