@@ -26,12 +26,7 @@ Também temos as estruturas de dados Lineares que incluem (listas, pilhas e fila
 
 > [Estruturas de Filas](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Estruturas-de-Filas)
 
+> [Árvores](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/%C3%81rvores)
+
 Estruturas de Listas Encadeadas
 
-## Estruturas de Dados não Lineares (Árvores);
-
-## Árvores Binárias
-
-## Árvores AVL
-
-## Árvores Rubro-Negras;
