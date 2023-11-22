@@ -22,7 +22,7 @@ Também temos as estruturas de dados Lineares que incluem (listas, pilhas e fila
 
 
 
-> [Estruturas de Pilhas](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Fila) 
+> [Estruturas de Pilhas](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Estrutrura-de-Pilhas) 
 
 > [Estruturas de Filas](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Estruturas-de-Filas)
 
