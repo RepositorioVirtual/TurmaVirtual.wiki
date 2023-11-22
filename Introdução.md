@@ -1,14 +1,15 @@
 # Olá,
 
-Seja Muito Bem-vindo Ao Nosso Repositório Virtual, 
+Seja muito bem-vindo ao nosso Repositório Virtual, 
 
-- Sim, 
+Sim, 
 
-Esse Repositório Também É Seu !!!
+Esse repositório também é SEU !!!
 
-Espero Que Estas Salas Virtuais Sejam Uteis No Seu Estudo E Principalmente No Seu Desenvolvimento Estudantil;
+Espero que essas salas virtuais sejam uteis no seu desenvolvimento estudantil;
 
-Caso Queira Entrar Em Contato, O Meu E-mail Estará Logo Abaixo No Rodapé Da Página;
+Caso queira entrar em contato comigo, utilize o meu e-mail que estará no rodapé da página;
+
 
 
 
