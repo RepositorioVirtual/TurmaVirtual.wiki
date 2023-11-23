@@ -1,8 +1,7 @@
-# Olá,
+# Seja muito bem-vindo ao nosso Repositório Virtual,
 
-![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/intro01.png?raw=true)
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/intro02.jpg?raw=true)
 
-Seja muito bem-vindo ao nosso Repositório Virtual, 
 
 Sim, 
 
