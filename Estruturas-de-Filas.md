@@ -25,7 +25,7 @@ Um item ou elemento só poderá ser removido se for pela primeira posição, ou 
 
 > Esse princípio usado em situações em que as operações precisam ser processadas na ordem em que foram recebidas.
 
-As filas indicam a ordem de quais programas serão executados primeiro, assim cada programa pode ter uma fila de conjuntos a serem processados, da qual, o primeiro a ser inserido será o primeiro a ser atendido. Ou, podemos pensar em problemas mais simples, como os de uma impressora que, tem uma fila de documentos a serem impressos, muitas vezes por mais de um usuário e ela simplesmente imprime-os de acordo com a ordem que a foi solicitada. 
+Ass filas indicam a ordem de quais programas serão executados primeiro, assim cada programa pode ter uma fila de conjuntos a serem processados, da qual, o primeiro a ser inserido será o primeiro a ser atendido. Ou, podemos pensar em problemas mais simples, como os de uma impressora que, tem uma fila de documentos a serem impressos, muitas vezes por mais de um usuário e ela simplesmente imprime-os de acordo com a ordem que a foi solicitada. 
 
 ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_fil04.jpg?raw=true)
 
