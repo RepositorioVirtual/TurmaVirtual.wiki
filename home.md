@@ -29,6 +29,8 @@ Espero que essas salas virtuais sejam uteis no seu desenvolvimento estudantil;
 
 ## Sala Virtual de Eletrônica Digital
 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/ele.jpg?raw=true)
+
 >[Sala Virtual de Eletrônica Digital](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Sala-Virtual-Eletr%C3%B4nica-Digital)
 
 Caso queira entrar em contato comigo, utilize o meu e-mail que estará no rodapé da página;
