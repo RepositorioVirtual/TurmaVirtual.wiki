@@ -1,4 +1,4 @@
-![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr01.jpg?raw=true)
+
 
 # Um DARDO ou Vários DADOS_?! 
 
@@ -23,6 +23,8 @@ Também temos as estruturas de dados Lineares que incluem (listas, pilhas e fila
 
 
 > [Estruturas de Pilhas](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Estrutrura-de-Pilhas) 
+
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_fil03.PNG?raw=true)
 
 > [Estruturas de Filas](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Estruturas-de-Filas)
 
