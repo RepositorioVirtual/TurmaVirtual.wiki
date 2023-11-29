@@ -17,7 +17,7 @@ Espero que essas salas virtuais sejam uteis no seu desenvolvimento estudantil;
 
 ## Sala Virtual de Estrutura de Dados
 
-![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr04.jpg?raw=true)
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr01.jpg?raw=true)
 
 >[Sala Virtual de Estrutura de Dados](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Sala-Virtual-de-Estrutura-de-Dados)
 
