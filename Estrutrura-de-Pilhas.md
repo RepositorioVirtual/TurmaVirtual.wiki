@@ -23,7 +23,12 @@ A estrutura de Pilhas é frequentemente usada para rastrear, gerenciar e desfaze
 
 ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil01.PNG?raw=true)
 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil04.PNG?raw=true)
 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil08.PNG?raw=true)
 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil09.PNG?raw=true)
+
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil010.PNG?raw=true)
 
 
