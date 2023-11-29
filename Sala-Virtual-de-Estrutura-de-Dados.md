@@ -1,4 +1,4 @@
-
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr04.jpg?raw=true)
 
 # Um DARDO ou Vários DADOS_?! 
 
