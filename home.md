@@ -17,6 +17,8 @@ Espero que essas salas virtuais sejam uteis no seu desenvolvimento estudantil;
 
 ## Sala Virtual de Estrutura de Dados
 
+
+
 >[Sala Virtual de Estrutura de Dados](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Sala-Virtual-de-Estrutura-de-Dados)
 
 ## Sala Virtual de Didática
