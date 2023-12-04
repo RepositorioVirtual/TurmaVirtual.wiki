@@ -1,5 +1,6 @@
 ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr04.jpg?raw=true)
 
+
 # Um DARDO ou Vários DADOS_?! 
 
 Tirando o nosso trocadilho semântico do português, nessa sala discutiremos os dados da programação. Eles representam uma unidade e um elemento de informação que pode ser acessado através de um identificador - ou seja, uma (Variável).
