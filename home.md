@@ -1,6 +1,6 @@
 # Seja Muito Bem-Vindo Ao Nosso Repositório Virtual,
 
-![]()
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/intro04.jpg?raw=true)
 
 
 Sim, 
