@@ -29,7 +29,7 @@ Também temos as estruturas de dados Lineares que incluem (listas, pilhas e fila
 
 > [Estruturas de Filas](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Estruturas-de-Filas)
 
-> [Árvores](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/%C3%81rvores)
+> [Árvore](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/%C3%81rvore)
 
-Estruturas de Listas Encadeadas
+
 
