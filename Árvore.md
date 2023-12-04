@@ -1,14 +1,29 @@
 ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_arvo02.png?raw=true)
+
+Imagine uma árvore genealógica com relacionamentos de todas as gerações: 
+
+* Avós, 
+* Pais, 
+* Filhos, 
+* Irmãos e assim por diante. 
+
+Geralmente organizado de modo hierárquico.
+
 ### Uma Árvore ou um Galho?
 
 Uma árvore é uma estrutura de dados não linear que representa dados de forma hierárquica. Ela é composta por um conjunto de entidades chamadas nós, que são conectados por arestas. Cada nó contém um valor ou dados e pode ou não ter um nó filho. 
 
 O primeiro nó da árvore é chamado de raiz, se este nó raiz é conectado por outro nó, a raiz é então um nó pai e o nó conectado é um nó filho, e as ligações são chamadas de arestas, sendo amplamente utilizadas em ciência da computação e especialmente em algoritmos de busca e classificação. Elas são eficientes e simples em relação ao tratamento computacional, diferentemente dos grafos. 
 
-* Raiz: O nó superior da árvore.
-* Filhos: Os nós que estão conectados à raiz.
-* Folhas: Os nós que não têm filhos.
+* Raiz: É o nó superior mais alto da árvore.
+* Aresta: É a ligação entre DOIS nós.
 * Nível: A distância da raiz até um nó.
+* Profundidade: É o tamanho do caminho percorrido do nó até a raiz.
+_____________________________________________________________________
+* Pai: É um nó que tem uma aresta apontando para um (Nó Filho).
+* Filhos: Um nó que tem um (Nó pai).
+* Folhas: Os nós que não têm filhos.
+
 
 As árvores podem ter representação gráfica que é  mais comum, na qual os nós são representados por círculos e as arestas são representadas por linhas, também temos a representação matricial em que dentro de uma matriz cada linha representa um nó da árvore, assim como, temos a representação por listas, sendo que cada nó é representado por um item da lista.
 
@@ -48,7 +63,7 @@ As árvores podem ser utilizadas em uma ampla variedade de aplicações, podendo
 Árvore de Diretórios: Uma árvore que representa a estrutura de um sistema de arquivos.
 
 
-* Uma árvore pode ser usada para representar a estrutura de uma árvore, com cada nó representando um galho ou folha.
+* As folhas são os últimos nós de uma árvore, elas são os nós sem filhos, assim como árvores reais (mundo real) onde temos a raiz, os ramos e, finalmente, as folhas.
 
 ## Árvores Binárias
 
