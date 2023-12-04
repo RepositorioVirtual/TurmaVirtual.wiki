@@ -3,7 +3,7 @@
 
 Uma árvore é uma estrutura de dados não linear que representa dados de forma hierárquica. Ela é composta por um conjunto de entidades chamadas nós, que são conectados por arestas. Cada nó contém um valor ou dados e pode ou não ter um nó filho. 
 
-O primeiro nó da árvore é chamado de raiz. Se este nó raiz é conectado por outro nó, a raiz é então um nó pai e o nó conectado é um nó filho. As ligações são chamadas de arestas. As árvores são amplamente utilizadas em ciência da computação, especialmente em algoritmos de busca e classificação. Elas são eficientes e simples em relação ao tratamento computacional, diferentemente dos grafos. 
+O primeiro nó da árvore é chamado de raiz, se este nó raiz é conectado por outro nó, a raiz é então um nó pai e o nó conectado é um nó filho, e as ligações são chamadas de arestas, sendo amplamente utilizadas em ciência da computação e especialmente em algoritmos de busca e classificação. Elas são eficientes e simples em relação ao tratamento computacional, diferentemente dos grafos. 
 
 * Raiz: O nó superior da árvore.
 * Filhos: Os nós que estão conectados à raiz.
