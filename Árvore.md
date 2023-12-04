@@ -67,6 +67,15 @@ As árvores podem ser utilizadas em uma ampla variedade de aplicações, podendo
 
 ## Árvores Binárias
 
+Uma árvore binária é uma estrutura de dados caracterizada por ter um elemento distinto, denominado raiz, com dois ponteiros para duas estruturas diferentes, denominadas subárvore esquerda e subárvore direita. Elas são amplamente utilizadas na computação, principalmente em estruturas de dados de busca, permitindo uma busca eficiente e facilmente implementada em várias linguagens de programação.
+
+* Cada nó da árvore contém um valor ou informação associada, e os nós filhos são organizados de acordo com uma relação de ordem.
+
+A profundidade de um nó é a distância deste nó até a raiz, assim como, o conjunto de nós com a mesma profundidade é denominado nível da árvore, sendo que a maior profundidade de um nó é a altura da árvore. 
+
+- Uma árvore “estritamente binária” é uma árvore na qual todo nó tem zero ou duas folhas.
+
+
 A busca binária é um algoritmo que encontra um elemento em uma árvore binária balanceada em tempo O(log n), onde n é o número de elementos na árvore.
 
 ## Árvores AVL
