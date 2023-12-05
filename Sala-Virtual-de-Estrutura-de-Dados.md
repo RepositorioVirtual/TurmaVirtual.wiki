@@ -23,13 +23,13 @@ Também temos as estruturas de dados Lineares que incluem (listas, pilhas e fila
 
 
 
-> [Estruturas de Pilhas](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Estrutrura-de-Pilhas) 
+> [Estrutura de Pilha](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Estrutrura-de-Pilha)
 
 ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_fil03.PNG?raw=true)
 
-> [Estruturas de Filas](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Estruturas-de-Filas)
+> 
 
-> [Árvore](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/%C3%81rvore)
+> 
 
 
 
