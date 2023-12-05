@@ -34,7 +34,7 @@ Espero que essas salas virtuais sejam uteis no seu desenvolvimento estudantil;
 
 >[ELETRÔNICA DIGITAL](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Sala-Virtual-Eletr%C3%B4nica-Digital)
 
-Caso queira entrar em contato comigo, utilize o meu e-mail que estará no rodapé da página;
+
 
 
 
