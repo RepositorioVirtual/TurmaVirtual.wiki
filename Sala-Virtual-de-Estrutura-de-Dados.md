@@ -22,14 +22,18 @@ Também temos as estruturas de dados Lineares que incluem (listas, pilhas e fila
 - As árvores incluem estruturas como árvores binárias, árvores balanceadas (AVL e Red-Black), e árvores B. Já grafos por sua vez, são usados para modelar relações complexas entre dados.
 
 
+![]()
 
-> [Estrutura de Pilha](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Estrutrura-de-Pilha)
+> [Estrutura de Pilha](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Estrutura-de-Pilha)
 
 ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_fil03.PNG?raw=true)
 
-> 
+> [Estrutura de Fila](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/Estrutura-de-Fila)
 
-> 
+![]( https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_arvo03.jpg?raw=true)
+
+> [Árvore](https://github.com/RepositorioVirtual/TurmaVirtual/wiki/%C3%81rvore)
+
 
 
 
