@@ -145,6 +145,13 @@ Ao inserir um novo nó na árvore, verifica-se se árvore ainda está balanceada
 # Árvores Rubro-Negras;
 
 
+Uma árvore rubro-negra é uma árvore binária de busca onde cada nó tem um atributo de cor, vermelho ou preto. Além dos requisitos ordinários impostos pelas árvores de busca binárias, as árvores rubro-negras tem os seguintes requisitos adicionais:
+
+
+- Um nó é vermelho ou preto.
+- A raiz é preta.
+- Se um nó é vermelho, então ambos os filhos são pretos.
+- Para todo caminho que vai da raiz até uma folha, o número de nós pretos é o mesmo.
 
 
 
