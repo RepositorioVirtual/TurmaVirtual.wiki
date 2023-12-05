@@ -154,6 +154,16 @@ Uma árvore rubro-negra é uma árvore binária de busca onde cada nó tem um at
 - Para todo caminho que vai da raiz até uma folha, o número de nós pretos é o mesmo.
 
 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/arvorubro02.png?raw=true)
+
+O balanceamento é mantido por um bit extra em cada nó que determina se ele é “vermelho” ou “preto” dentro do conjunto de regras que rege a árvore, cada nó também conta com os campos dados do nó, filho esquerdo do nó, filho direito do nó e pai do nó. Uma árvore rubro-negra estará sempre balanceada, pois segue um conjunto de regras, como por exemplo a de que cada novo nó inserido na árvore, obedece o esquema de menor para o lado esquerdo e maior para o lado direito ou aquela regra que nos mostra que todos os caminhos a partir da raiz até qualquer folha passam pelo mesmo número de nós pretos. Os nós vermelhos que não sejam folhas possuem apenas filhos pretos.
+
+- A cada vez que uma operação é realizada na árvore, testa-se este conjunto de propriedades e são efetuadas rotações e ajuste de cores até que a árvore satisfaça todas estas regras.
+
+
+A implementação de uma árvore rubro-negra em Java, por exemplo, envolve a inserção e remoção de nós, bem como a manutenção das propriedades da árvore existindo muitas maneiras de implementa-la. Você pode começar criando uma classe para representar um nó da árvore. Cada nó deve ter um valor, um ponteiro para o filho esquerdo, um ponteiro para o filho direito, um ponteiro para o pai e um campo de cor (vermelho ou preto), em seguida, você pode criar uma classe para representar a própria árvore, que deve ter um ponteiro para a raiz da árvore.
+
+
 
 
 
