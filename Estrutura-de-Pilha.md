@@ -1,4 +1,4 @@
-![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil11.png?raw=true)
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil12.png?raw=true)
 
 * Uma pilha é um caso especial de uma lista, sendo um estrutura linear de dados, sendo acessada apenas por uma de suas extremidades. 
 
@@ -22,11 +22,6 @@ A estrutura de Pilhas é frequentemente usada para rastrear, gerenciar e desfaze
 
 * Os vetores tem uma variável indicando a posição do topo da Pilha;
 
-![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil01.PNG?raw=true)
-
-![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil04.PNG?raw=true)
-
-![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil08.PNG?raw=true)
 
 ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil09.PNG?raw=true)
 
