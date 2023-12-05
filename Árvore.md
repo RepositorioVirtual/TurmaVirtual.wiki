@@ -52,22 +52,27 @@ As árvores podem ter representação gráfica que é  mais comum, na qual os n�
 
 Uma matriz em que cada linha representa um nó da árvore.
 
-![]()
 
 
 * Representação por lista: 
 
     [A, [B, C], [D, E]]
 
-![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_arvo10.png?raw=true)
 
 Lista de nós, em que cada nó é representado por um item da lista.
+
 
 * Árvore BINÁRIA: Uma árvore em que cada nó pode ter no máximo dois filhos.
 
 * Árvore COMPLETA: Uma árvore binária em que todos os níveis, exceto o último, estão completamente cheios.
 
 * Árvore BALANCEADA: Uma árvore em que a diferença entre o número de filhos de cada nó é pequena.
+
+> EXEMPLO DE COMO UMA ÁRVORE PODE SER COMPLEXA:
+
+
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_arvo13.png?raw=true)
+
 
 As árvores podem ser utilizadas em uma ampla variedade de aplicações, podendo ser usadas para organizar dados de forma hierárquica, facilitando a localização de dados específicos, implementando algoritmos de busca eficientes como a busca binária, implementando algoritmos de ordenação eficientes como a ordenação por inserção, além de serem usadas para representar objetos gráficos complexos, como árvores e edifícios.
 
@@ -77,11 +82,11 @@ As árvores podem ser utilizadas em uma ampla variedade de aplicações, podendo
 ![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_arvo07.jpg?raw=true)
 
 
-# Árvores Binárias
+# Árvore Binária
 
 Uma árvore binária é uma estrutura de dados caracterizada por ter um elemento distinto, denominado raiz, com dois ponteiros para duas estruturas diferentes, denominadas subárvore esquerda e subárvore direita. 
 
-![]()
+
 
 Elas são frequentemente usadas para armazenar dados em ordem, por exemplo, uma árvore binária pode ser usada para armazenar números inteiros em ordem crescente, com isso, cada nó da árvore contém um número inteiro e os filhos à esquerda do nó contêm números menores que o número no nó. 
 
@@ -97,6 +102,8 @@ Os sistemas de arquivos usam árvores binárias para armazenar arquivos e pastas
 Cada nó da árvore contém um valor ou informação associada, e os nós filhos são organizados de acordo com uma relação de ordem. A profundidade de um nó é a distância deste nó até a raiz, assim como, o conjunto de nós com a mesma profundidade é denominado nível da árvore, sendo que a maior profundidade de um nó é a altura da árvore. 
 
 - Uma árvore “estritamente binária” é uma árvore na qual todo nó tem zero ou duas folhas.
+
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/arvobin02.png?raw=true)
 
 A busca binária é um algoritmo que encontra um elemento em uma árvore binária balanceada em tempo O (log n), onde n é o número de elementos na árvore.
 
@@ -120,18 +127,26 @@ As alturas das duas maiores sub-árvores, a partir de cada nó, não podem ultra
 
 Para todo nó (v) em uma árvore AVL, a altura de suas duas sub-árvores, esquerda e direita, difere em módulo de no máximo uma. Essa propriedade garante que a altura de qualquer nó na árvore seja no máximo dois a mais do que a altura de seu filho mais alto.
 
-- Busca - Inserção - Remoção
+A inserção em uma árvore AVL é semelhante à inserção em uma árvore binária de busca, mas utilizando rotações para a esquerda ou para a direita.
 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_arvo12.png?raw=true)
 
+Ao inserir um novo nó na árvore, verifica-se se árvore ainda está balanceada, se não estiver, faça-se as rotações necessárias até equilibrá-la.
 
+- Se houver um desbalanceamento na sub-árvore da direita do filho da esquerda do nó, faça uma rotação dupla à direita.
 
+- Se houver um desbalanceamento na sub-árvore da esquerda do filho da esquerda do nó, faça uma rotação simples à direita.
 
+- Se houver um desbalanceamento na sub-árvore da direita do filho da direita do nó, faça uma rotação simples à esquerda.
 
-
-
-
-
-
+- Se houver um desbalanceamento na sub-árvore da esquerda do filho da direita do nó, faça uma rotação dupla à esquerda.
 
 
 # Árvores Rubro-Negras;
+
+
+
+
+
+
+
