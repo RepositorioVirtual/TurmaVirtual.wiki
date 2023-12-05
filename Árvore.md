@@ -7,19 +7,28 @@ Imagine uma árvore genealógica com relacionamentos de todas as gerações:
 * Filhos, 
 * Irmãos e assim por diante. 
 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_arvo01.jpg?raw=true)
+
 Árvore Genealógica: Uma árvore que representa a ascendência e descendência de uma pessoa.
 
 # Uma Árvore ou um Galho?
 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_arvo11.png?raw=true)
+
 Uma árvore é uma estrutura de dados não linear que representa dados de forma hierárquica. Ela é composta por um conjunto de entidades chamadas nós, que são conectados por arestas. Cada nó contém um valor ou dados e pode ou não ter um nó filho. 
 
-O primeiro nó da árvore é chamado de raiz, se este nó raiz é conectado por outro nó, a raiz é então um nó pai e o nó conectado é um nó filho, e as ligações são chamadas de arestas, sendo amplamente utilizadas em ciência da computação e especialmente em algoritmos de busca e classificação. Elas são eficientes e simples em relação ao tratamento computacional, diferentemente dos grafos. 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_arvo05.png?raw=true)
+
+O primeiro nó da árvore é chamado de raiz, se este nó raiz é conectado por outro nó, a raiz é então um nó pai e o nó conectado é um nó filho, e as ligações são chamadas de arestas.
+
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_arvo06.png?raw=true)
 
 * Raiz: É o nó superior mais alto da árvore.
 * Aresta: É a ligação entre DOIS nós.
 * Nível: A distância da raiz até um nó.
 * Profundidade: É o tamanho do caminho percorrido do nó até a raiz.
 _____________________________________________________________________
+
 * Pai: É um nó que tem uma aresta apontando para um (Nó Filho).
 * Filhos: Um nó que tem um (Nó pai).
 * Folhas: Os nós que não têm filhos.
@@ -27,24 +36,30 @@ _____________________________________________________________________
 
 As árvores podem ter representação gráfica que é  mais comum, na qual os nós são representados por círculos e as arestas são representadas por linhas, também temos a representação matricial em que dentro de uma matriz cada linha representa um nó da árvore, assim como, temos a representação por listas, sendo que cada nó é representado por um item da lista.
 
+
 * Representação matricial:
 
 
-| Nível | Nó |
+| Nível| Nó |
 
-|---|---|
+ | --- | --- |
 
-| 0 | A |
+ |  0  |  A  |
 
-| 1 | B, C |
+ |  1  |  B, C |
 
-| 2 | D, E |
+ |  2  |  D, E |
 
 Uma matriz em que cada linha representa um nó da árvore.
 
+![]()
+
+
 * Representação por lista: 
 
-[A, [B, C], [D, E]]
+    [A, [B, C], [D, E]]
+
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_arvo10.png?raw=true)
 
 Lista de nós, em que cada nó é representado por um item da lista.
 
@@ -54,18 +69,23 @@ Lista de nós, em que cada nó é representado por um item da lista.
 
 * Árvore BALANCEADA: Uma árvore em que a diferença entre o número de filhos de cada nó é pequena.
 
-As árvores podem ser utilizadas em uma ampla variedade de aplicações, podendo ser usadas para organizar dados de forma hierárquica, facilitando a localização de dados específicos, implementando algoritmos de busca eficientes, como a busca binária, implementando algoritmos de ordenação eficientes, como a ordenação por inserção, além de serem usadas para representar objetos gráficos complexos, como árvores e edifícios.
+As árvores podem ser utilizadas em uma ampla variedade de aplicações, podendo ser usadas para organizar dados de forma hierárquica, facilitando a localização de dados específicos, implementando algoritmos de busca eficientes como a busca binária, implementando algoritmos de ordenação eficientes como a ordenação por inserção, além de serem usadas para representar objetos gráficos complexos, como árvores e edifícios.
 
 
 * As folhas são os últimos nós de uma árvore, elas são os nós sem filhos, assim como árvores reais (mundo real) onde temos a raiz, os ramos e, finalmente, as folhas.
 
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_arvo07.jpg?raw=true)
 
 
 # Árvores Binárias
 
-Uma árvore binária é uma estrutura de dados caracterizada por ter um elemento distinto, denominado raiz, com dois ponteiros para duas estruturas diferentes, denominadas subárvore esquerda e subárvore direita. Elas são frequentemente usadas para armazenar dados em ordem, por exemplo, uma árvore binária pode ser usada para armazenar números inteiros em ordem crescente, com isso, cada nó da árvore contém um número inteiro e os filhos à esquerda do nó contêm números menores que o número no nó. 
+Uma árvore binária é uma estrutura de dados caracterizada por ter um elemento distinto, denominado raiz, com dois ponteiros para duas estruturas diferentes, denominadas subárvore esquerda e subárvore direita. 
 
-Sendo amplamente utilizada na computação, principalmente em estruturas de dados de busca, porém sendo bastante versátil, usada para uma variedade de tarefas. Algumas das operações básicas que podem ser realizadas em árvores binárias incluem:
+![]()
+
+Elas são frequentemente usadas para armazenar dados em ordem, por exemplo, uma árvore binária pode ser usada para armazenar números inteiros em ordem crescente, com isso, cada nó da árvore contém um número inteiro e os filhos à esquerda do nó contêm números menores que o número no nó. 
+
+Algumas das operações básicas que podem ser realizadas em árvores binárias incluem:
 
 * Busca: Encontrar um nó na árvore com um valor específico.
 * Inserção: Adicionar um novo nó à árvore.
