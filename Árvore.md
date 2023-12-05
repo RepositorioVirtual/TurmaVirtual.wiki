@@ -7,7 +7,7 @@ Imagine uma árvore genealógica com relacionamentos de todas as gerações:
 * Filhos, 
 * Irmãos e assim por diante. 
 
-Geralmente organizado de modo hierárquico.
+Árvore Genealógica: Uma árvore que representa a ascendência e descendência de uma pessoa.
 
 # Uma Árvore ou um Galho?
 
@@ -56,14 +56,10 @@ Lista de nós, em que cada nó é representado por um item da lista.
 
 As árvores podem ser utilizadas em uma ampla variedade de aplicações, podendo ser usadas para organizar dados de forma hierárquica, facilitando a localização de dados específicos, implementando algoritmos de busca eficientes, como a busca binária, implementando algoritmos de ordenação eficientes, como a ordenação por inserção, além de serem usadas para representar objetos gráficos complexos, como árvores e edifícios.
 
-> (CUIDADO) Não Confunda !!!
-
-Árvore Genealógica: Uma árvore que representa a ascendência e descendência de uma pessoa.
-
-Árvore de Diretórios: Uma árvore que representa a estrutura de um sistema de arquivos.
-
 
 * As folhas são os últimos nós de uma árvore, elas são os nós sem filhos, assim como árvores reais (mundo real) onde temos a raiz, os ramos e, finalmente, as folhas.
+
+
 
 # Árvores Binárias
 
@@ -90,6 +86,32 @@ Cada nó só tem três atributos:
 * left_child: o filho da esquerda.
 * right_child: o filho da direita.
 
-# Árvores AVL
+
+
+
+# Árvore Balanceada ou AVL ?
+
+
+Uma árvore AVL é uma árvore binária de busca (Auto Balanceada), ou seja, uma árvore que garante que a altura de qualquer nó na árvore seja no máximo dois a mais do que a altura de seu filho mais alto, garantindo que a complexidade das operações de busca, inserção e remoção na árvore seja O(log n), onde (n) é o número de elementos na árvore, sendo as árvores de busca balanceada mais simples e eficientes, amplamente utilizadas em aplicações práticas. 
+
+* Inventada por (Adelson-Velskii e Landis) em 1962.
+
+As alturas das duas maiores sub-árvores, a partir de cada nó, não podem ultrapassar, em módulo, uma unidade garantindo que a árvore sempre esteja balanceada, o que é importante para garantir que as operações de busca, inserção e remoção tenham complexidade O(log n). A medida em que as operações de inserção e remoção são efetuadas, a árvore é balanceada, para isso, são utilizados critérios para definir balanceamento, como restrições impostas na diferença das alturas das sub-árvores de cada nó. 
+
+Para todo nó (v) em uma árvore AVL, a altura de suas duas sub-árvores, esquerda e direita, difere em módulo de no máximo uma. Essa propriedade garante que a altura de qualquer nó na árvore seja no máximo dois a mais do que a altura de seu filho mais alto.
+
+- Busca - Inserção - Remoção
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Árvores Rubro-Negras;
