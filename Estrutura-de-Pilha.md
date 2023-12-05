@@ -1,4 +1,5 @@
-![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil03.jpg?raw=true)
+![](https://github.com/RepositorioVirtual/TurmaVirtual/blob/main/estr_pil11.png?raw=true)
+
 * Uma pilha é um caso especial de uma lista, sendo um estrutura linear de dados, sendo acessada apenas por uma de suas extremidades. 
 
 Pilha (Stack), é uma estrutura de dados que segue o princípio de:
